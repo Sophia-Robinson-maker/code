@@ -40,7 +40,7 @@ img_aug: false
 img_size:
 - 384
 - 128
-keep_rgb_prob: 0.3
+keep_rgb_prob: 0.9
 log_period: 100
 lora_layers: 4
 lora_lr_factor: 5.0
