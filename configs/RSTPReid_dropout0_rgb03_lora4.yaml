@@ -51,7 +51,7 @@ milestones:
 min_modalities_keep: 1
 missing_sketch_policy: mask
 modality_dropout_prob: 0.3
-modality_dropout_warmup_epochs: 0
+modality_dropout_warmup_epochs: 5
 momentum: 0.9
 name: MFCRAF
 num_epoch: 30
