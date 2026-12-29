@@ -56,7 +56,7 @@ class SPALoRALinear(nn.Module):
 
 
 class StateConditionedPartAwareTransformer(nn.Module):
-    def __init__(self, transformer, rank=4, experts=4, parts=3, lora_layers=2):
+    def __init__(self, transformer, rank=4, experts=4, parts=3, lora_layers=4):
         super().__init__()
         self.resblocks = transformer.resblocks
         if not 1 <= lora_layers <= len(self.resblocks):
