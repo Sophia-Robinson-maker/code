@@ -100,7 +100,7 @@ def get_args(argv=None):
         "--spa_experts", "--num_loras", dest="spa_experts", type=int, default=4
     )
     p.add_argument("--spa_parts", type=int, default=3)
-    p.add_argument("--lora_layers", type=int, default=2)
+    p.add_argument("--lora_layers", type=int, default=4)
     p.add_argument("--modality_dropout_prob", type=float, default=0.3)
     p.add_argument("--keep_rgb_prob", type=float, default=0.9)
     p.add_argument("--min_modalities_keep", type=int, default=1)
